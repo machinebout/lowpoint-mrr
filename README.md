@@ -54,7 +54,7 @@ Each month churn removes its share of customers and MRR, expansion grows the MRR
 
 ## Lowpoint Pro (optional, paid)
 
-The forecast is free and complete. [Lowpoint Pro](https://machinebout.gumroad.com/l/lowpoint-pro-obsidian) (US$12, one time) adds two buttons under each block: **Copy as Markdown** (summary and scenario table, ready to paste into an investor update or a monthly review) and **Export CSV** (saves the month by month table next to your note for Excel or Google Sheets). The same key works in Lowpoint Cash Flow, Runway, Break Even and Rate, and includes 6 ready money notes. Without a key the buttons only explain Pro.
+The forecast is free and complete. [Lowpoint Pro](https://machinebout.gumroad.com/l/lowpoint-pro-obsidian) (US$12, one time) adds two buttons under each block: **Copy as Markdown** (summary and scenario table, ready to paste into an investor update or a monthly review) and **Export CSV** (saves the month by month table next to your note for Excel or Google Sheets). The same key works in Lowpoint Cash Flow, Runway, Break Even, Rate and Hire, and includes 6 ready money notes. Without a key the buttons only explain Pro.
 
 To turn Pro on, paste your key in Settings > Lowpoint MRR and press Verify.
 
@@ -64,7 +64,7 @@ Everything is calculated in your vault. The plugin collects nothing, has no tele
 
 ## Related
 
-Other free Lowpoint plugins: [Lowpoint Cash Flow](https://community.obsidian.md/plugins/lowpoint-cash-flow) (13 week cash forecast), [Lowpoint Runway](https://community.obsidian.md/plugins/lowpoint-runway) (runway and burn rate), [Lowpoint Break Even](https://community.obsidian.md/plugins/lowpoint-break-even) (break even and pricing), [Lowpoint Rate](https://community.obsidian.md/plugins/lowpoint-rate) (freelance rate).
+Other free Lowpoint plugins: [Lowpoint Cash Flow](https://community.obsidian.md/plugins/lowpoint-cash-flow) (13 week cash forecast), [Lowpoint Runway](https://community.obsidian.md/plugins/lowpoint-runway) (runway and burn rate), [Lowpoint Break Even](https://community.obsidian.md/plugins/lowpoint-break-even) (break even and pricing), [Lowpoint Rate](https://community.obsidian.md/plugins/lowpoint-rate) (freelance rate), [Lowpoint Hire](https://community.obsidian.md/plugins/lowpoint-hire) (hiring cost).
 
 ## License
 

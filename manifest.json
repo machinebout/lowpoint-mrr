@@ -1,0 +1,10 @@
+{
+  "id": "lowpoint-mrr",
+  "name": "Lowpoint MRR",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Forecast subscription revenue from a simple code block: MRR, ARR, churn, LTV, CAC payback and the month you reach your goal, with what if scenarios.",
+  "author": "Machine Bout",
+  "authorUrl": "https://github.com/machinebout",
+  "isDesktopOnly": false
+}
